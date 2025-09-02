@@ -24,4 +24,5 @@ urlpatterns = [
 ]
 urlpatterns += [
     path("basicauth/", include("basicauth.urls")),
+    path("tokenauth/", include("tokenAuth.urls")),
 ]
